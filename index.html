@@ -46,6 +46,9 @@
     a:hover, a:focus-visible { text-decoration: underline; }
     .mail { font-size: 17px; font-weight: 600; }
     .note { color: var(--muted); font-size: 15px; }
+    .policies { margin: 12px 0 0; padding: 0; list-style: none; }
+    .policies li { margin: 4px 0; }
+    .policies a { font-weight: 600; }
     footer { padding: 32px 0 56px; color: var(--muted); font-size: 14px; }
     footer dl { margin: 0 0 12px; display: grid; grid-template-columns: max-content 1fr; gap: 2px 16px; }
     footer dt { font-weight: 600; color: var(--ink); }
@@ -86,7 +89,10 @@
 
       <section aria-labelledby="privacy">
         <h2 id="privacy">개인정보처리방침<span>Privacy Policy</span></h2>
-        <p class="note">앱을 출시하면 앱마다 개인정보처리방침을 이곳에 올립니다.<br>Privacy policies for each app will be listed here at launch.</p>
+        <ul class="policies">
+          <li><a href="subunsubun/privacy/">수분수분</a></li>
+        </ul>
+        <p class="note">앱마다 개인정보처리방침을 따로 둡니다.<br>Each app has its own privacy policy.</p>
       </section>
     </main>
 
